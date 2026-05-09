@@ -1,1 +1,1 @@
-aml-saaa-app/package.json
+package.json
